@@ -1,0 +1,40 @@
+import java.util.Scanner;
+import java.util.Stack;
+
+public class Main {
+    public static void main(String[] args) {
+        Stack<Integer> a = new Stack<>();
+        Scanner sc = new Scanner(System.in);
+
+        System.out.print("How many elements do you want to push? ");
+        int n = sc.nextInt();
+
+        // Push elements from user input
+        for (int i = 0; i < n; i++) {
+            System.out.print("Enter element " + (i + 1) + ": ");
+            int value = sc.nextInt();
+            a.push(value);
+        }
+
+        System.out.println("Stack: " + a);
+
+        // Peek
+        if (!a.isEmpty()) {
+            System.out.println("Top element (peek): " + a.peek());
+        }
+
+        // Pop
+        if (!a.isEmpty()) {
+            System.out.println("Popped element: " + a.pop());
+        }
+
+        // Check if empty
+        System.out.println("Is stack empty? " + a.isEmpty());
+
+        // Final stack
+        System.out.println("Stack after pop: " + a);
+        
+
+        sc.close();
+    }
+}
